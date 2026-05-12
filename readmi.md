@@ -49,4 +49,4 @@ namespace SafeDivision
 }
 ```
 Скриншот:
-<a href="https://github.com/Alaska2390/exz/blob/master/screen.png?raw=true"></a>
+<img src="https://github.com/Alaska2390/exz/blob/master/screen.png?raw=true">
